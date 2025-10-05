@@ -1,0 +1,45 @@
+.registerContainer {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.registerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.registerInput {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.registerButton {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+}
+.registerButton:active {
+    background-color: #555;
+    color: #fff;
+    transform: scale(0.98);
+}
+
+.loaderInline {
+    display: inline-block;
+    margin: 0 auto;
+    vertical-align:middle;
+}
+
+.login_link{
+    margin-top: 20px;
+}

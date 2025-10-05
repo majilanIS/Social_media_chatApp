@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+h1, h3, p{
+    text-align: center;
+}
+p{
+    max-width: 900px;
+    margin: 0 auto;
+}

@@ -1,0 +1,167 @@
+/* ===========================
+   Navbar Base Styles
+=========================== */
+.nav {
+    position: fixed;
+    /* stick at top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    /* consistent height */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background: #e3dbdb;
+    /* dark desktop navbar */
+    color: #222;
+    z-index: 1000;
+    /* above all content */
+}
+
+/* Logo */
+.logo_image {
+    /* background-color: gold; */
+    border-radius: 50%;
+    padding: 10px 6px;
+    /* corrected syntax */
+    margin-left: 200px;
+}
+
+.logo_image img {
+    width: 100%;
+    height: 60px;
+}
+
+/* Menu - desktop */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.linkGroup {
+    display: flex;
+    gap: 15px;
+}
+
+.link {
+    text-decoration: none;
+    color: #222;
+    /* desktop links white */
+    transition: 0.3s;
+}
+
+.link:hover {
+    color: #f39c12;
+}
+
+.active {
+    color: #f39c12;
+    font-weight: bold;
+}
+
+/* Hamburger icon - hidden on desktop */
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.profileWrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdownMenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    min-width: 180px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.dropdownLink {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    color: #333;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.dropdownLink:hover {
+    background: #f5f5f5;
+    color: #000;
+}
+/* ===========================
+   Mobile Styles
+=========================== */
+@media (max-width: 768px) {
+    .nav{
+        height: auto !important;
+        background-color: #fff;
+    }
+      .logo_image{
+        background-color: gold;
+        border-radius: 50%;
+        padding: 15px 15px;
+    /* corrected syntax */
+      }
+    /* Show hamburger */
+    .hamburger {
+        display: block;
+    }
+
+    /* Mobile menu */
+    .menu {
+        position: absolute;
+        top: 74px;
+        /* below navbar */
+        left: 0;
+        width: 100%;
+        background: #fff;
+        /* white background */
+        flex-direction: column;
+        align-items: flex-end;
+        /* align links right */
+        padding: 20px 30px;
+        /* right padding for margin effect */
+        gap: 20px;
+        display: none;
+        /* hidden by default */
+        z-index: 999;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        /* optional shadow */
+    }
+
+    /* Show menu when open */
+    .menu.open {
+        display: flex;
+    }
+
+    .linkGroup {
+        flex-direction: column;
+        align-items: flex-end;
+        /* align links to right */
+        gap: 10px;
+    }
+
+    /* Mobile link colors */
+    .link,
+    .active {
+        color: #000 !important;
+        /* black links on mobile */
+    }
+
+    .link:hover {
+        color: #f39c12;
+        /* hover effect remains */
+    }
+}
